@@ -257,7 +257,7 @@ These targets ensure the application remains responsive and efficient even with 
 For development purposes, you can build the application locally:
 
 ### Prerequisites
-- Python 3.9+ with `uv` package manager
+- Python 3.11+ with `uv` package manager
 - Platform-specific dependencies (see [Development Setup](#-development) above)
 
 ### Build Commands
