@@ -257,7 +257,7 @@ These targets ensure the application remains responsive and efficient even with 
 For development purposes, you can build the application locally:
 
 ### Prerequisites
-- Python 3.9+ with `uv` package manager
+- Python 3.11+ with `uv` package manager
 - Platform-specific dependencies (see [Development Setup](#-development) above)
 
 ### Build Commands
@@ -384,7 +384,7 @@ We use `uv` instead of traditional pip because it's:
 
 ## Requirements
 
-- Python 3.8 or higher
+- Python 3.11 or higher
 - BackBlaze B2 account with S3-compatible API access
 - `uv` package manager (automatically installed by build scripts)
 
