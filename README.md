@@ -384,7 +384,7 @@ We use `uv` instead of traditional pip because it's:
 
 ## Requirements
 
-- Python 3.8 or higher
+- Python 3.11 or higher
 - BackBlaze B2 account with S3-compatible API access
 - `uv` package manager (automatically installed by build scripts)
 
